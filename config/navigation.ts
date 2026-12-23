@@ -230,7 +230,7 @@ export const SIDEBAR_NAV_GROUPS: NavGroup[] = [
         title: "Kanban",
         href: "/dashboard/apps/kanban",
         icon: SquareKanban,
-        phase: "Phase 4",
+        phase: "Phase 4A (Live)",
       },
       {
         title: "Notes",
@@ -246,13 +246,13 @@ export const SIDEBAR_NAV_GROUPS: NavGroup[] = [
         icon: MessageSquare,
         badge: "5",
         badgeVariant: "count",
-        phase: "Phase 4",
+        phase: "Phase 4A (Live)",
       },
       {
         title: "Social Media",
         href: "/dashboard/apps/social-media",
         icon: MessageSquareHeart,
-        phase: "Phase 4",
+        phase: "Phase 4A (Live)",
       },
       {
         title: "Workflow Automation",
