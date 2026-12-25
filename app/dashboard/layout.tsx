@@ -38,7 +38,10 @@ export default function DashboardLayout({
       <AppSidebar />
       <SidebarInset className="min-w-0 overflow-x-clip md:peer-data-[variant=inset]:border md:peer-data-[variant=inset]:shadow-none">
         <SiteHeader />
-        <div className="flex flex-1 flex-col">
+        <div
+          className="group/layout flex flex-1 flex-col"
+          data-theme-content-layout={config.contentLayout}
+        >
           <div
             className={cn(
               "@container/main p-4",

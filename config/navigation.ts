@@ -238,7 +238,7 @@ export const SIDEBAR_NAV_GROUPS: NavGroup[] = [
         icon: StickyNote,
         badge: "8",
         badgeVariant: "count",
-        phase: "Phase 4",
+        phase: "Phase 4B (Live)",
       },
       {
         title: "Chats",
@@ -260,13 +260,13 @@ export const SIDEBAR_NAV_GROUPS: NavGroup[] = [
         icon: Workflow,
         badge: "New",
         badgeVariant: "new",
-        phase: "Phase 4",
+        phase: "Phase 4B (Live)",
       },
       {
         title: "Mail",
         href: "/dashboard/apps/mail",
         icon: Mail,
-        phase: "Phase 4",
+        phase: "Phase 4B (Live)",
       },
       {
         title: "Todo List App",
